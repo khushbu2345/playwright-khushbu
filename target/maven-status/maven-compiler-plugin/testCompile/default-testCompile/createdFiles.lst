@@ -1,0 +1,12 @@
+base\BaseTest.class
+base\LoginB2c.class
+B2cAutomation\Opensite.class
+base\TestExample.class
+b2c\EmailPage.class
+b2c\LoginPage.class
+base\LoginTest2.class
+b2c\HomePage.class
+utils\ExtentManager.class
+b2c\BaseB2c.class
+b2c\LoginTest.class
+utils\ScreenshortsUtil.class

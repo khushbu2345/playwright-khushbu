@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+
+ <modelVersion>4.0.0</modelVersion>
+
+ <groupId>framework</groupId>
+ <artifactId>ProjectPlaywright</artifactId>
+ <version>0.0.1-SNAPSHOT</version>
+
+ <properties>
+  <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+  <maven.compiler.release>17</maven.compiler.release>
+ </properties>
+
+ <dependencies>
+
+  <!-- Playwright -->
+  <dependency>
+   <groupId>com.microsoft.playwright</groupId>
+   <artifactId>playwright</artifactId>
+   <version>1.58.0</version>
+  </dependency>
+
+  <dependency>
+ <groupId>org.testng</groupId>
+ <artifactId>testng</artifactId>
+ <version>7.12.0</version>
+ <scope>test</scope>
+</dependency>
+
+<dependency>
+    <groupId>com.sun.mail</groupId>
+    <artifactId>javax.mail</artifactId>
+    <version>1.6.2</version>
+</dependency>
+
+<dependency>
+    <groupId>com.sun.mail</groupId>
+    <artifactId>jakarta.mail</artifactId>
+    <version>2.0.1</version>
+</dependency>
+
+<!-- Source: https://mvnrepository.com/artifact/com.aventstack/extentreports -->
+<dependency>
+    <groupId>com.aventstack</groupId>
+    <artifactId>extentreports</artifactId>
+    <version>5.1.2</version>
+    <scope>compile</scope>
+</dependency>
+
+ </dependencies>
+
+ <build>
+  <plugins> 
+
+   <plugin>
+    <artifactId>maven-compiler-plugin</artifactId>
+    <version>3.13.0</version>
+   </plugin>
+
+   <plugin>
+    <artifactId>maven-surefire-plugin</artifactId>
+    <version>3.3.0</version>
+   </plugin>
+
+  </plugins>
+ </build>
+
+</project>
